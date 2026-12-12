@@ -4,9 +4,9 @@ This file is auto-generated from the latest successful **Production Verification
 
 ## Source
 
-- Workflow run ID: `48787887432`
-- Workflow run URL: https://github.com/JStoweYouKnow/Ytb/actions/runs/48787887432
-- Generated at: `2026-12-11T13:02:05.410Z`
+- Workflow run ID: `48977305056`
+- Workflow run URL: https://github.com/JStoweYouKnow/Ytb/actions/runs/48977305056
+- Generated at: `2026-12-12T13:02:09.680Z`
 
 ## Command
 
@@ -14,20 +14,20 @@ This file is auto-generated from the latest successful **Production Verification
 npm run verify:production
 ```
 
-## Latest Result (2026-12-11T13:01:48.178Z)
+## Latest Result (2026-12-12T13:01:46.621Z)
 
 ```json
 {
-  "checkedAt": "2026-12-11T13:01:48.178Z",
+  "checkedAt": "2026-12-12T13:01:46.621Z",
   "targetUrl": "https://ashanti-6exqtj2u2q-uc.a.run.app",
   "stage": {
     "health": {
       "result": "pass",
-      "elapsedMs": 128,
+      "elapsedMs": 111,
       "payload": {
         "status": "healthy",
-        "timestamp": "2026-12-11T13:01:48.283Z",
-        "uptime": 3.844574097,
+        "timestamp": "2026-12-12T13:01:46.706Z",
+        "uptime": 3.8349526,
         "models": {
           "text": "gemini-3-flash-preview",
           "live": "gemini-2.5-flash-native-audio-preview-12-2025"
@@ -38,7 +38,7 @@ npm run verify:production
       "wsUrl": "wss://ashanti-6exqtj2u2q-uc.a.run.app/ws",
       "opened": true,
       "connectedToGemini": true,
-      "sessionId": "session_1796994108374_2onoykjh1",
+      "sessionId": "session_1797080506790_fjcvrmsuu",
       "sentImageChunk": true,
       "sentAudioChunk": true,
       "sentTextTurn": true,
@@ -48,14 +48,14 @@ npm run verify:production
       "sawTextPart": false,
       "serverContentSample": null,
       "errors": [],
-      "elapsedMs": 867,
+      "elapsedMs": 1050,
       "result": "pass",
       "message": "Gemini live handshake succeeded and multimodal payload dispatch completed (no model event observed before close)"
     },
     "liveOutputProbe": {
       "wsUrl": "wss://ashanti-6exqtj2u2q-uc.a.run.app/ws",
       "attempts": 3,
-      "elapsedMs": 457,
+      "elapsedMs": 493,
       "result": "fail",
       "message": "No live output sample captured in probe attempts",
       "sample": null,
@@ -64,11 +64,11 @@ npm run verify:production
           "attempt": 1,
           "wsUrl": "wss://ashanti-6exqtj2u2q-uc.a.run.app/ws",
           "connectedToGemini": true,
-          "sessionId": "session_1796994110440_3zxb16idt",
+          "sessionId": "session_1797080509043_2tqgal2sx",
           "sawServerContent": false,
           "sawToolCall": false,
           "serverContentSample": null,
-          "elapsedMs": 155,
+          "elapsedMs": 181,
           "result": "fail",
           "message": "Probe socket closed before model output (code=1000, reason=Session ended)"
         },
@@ -76,11 +76,11 @@ npm run verify:production
           "attempt": 2,
           "wsUrl": "wss://ashanti-6exqtj2u2q-uc.a.run.app/ws",
           "connectedToGemini": true,
-          "sessionId": "session_1796994110588_hzy73iobf",
+          "sessionId": "session_1797080509215_x261rv7ry",
           "sawServerContent": false,
           "sawToolCall": false,
           "serverContentSample": null,
-          "elapsedMs": 151,
+          "elapsedMs": 154,
           "result": "fail",
           "message": "Probe socket closed before model output (code=1000, reason=Session ended)"
         },
@@ -88,11 +88,11 @@ npm run verify:production
           "attempt": 3,
           "wsUrl": "wss://ashanti-6exqtj2u2q-uc.a.run.app/ws",
           "connectedToGemini": true,
-          "sessionId": "session_1796994110746_fv6jf2anm",
+          "sessionId": "session_1797080509366_9toibi8sw",
           "sawServerContent": false,
           "sawToolCall": false,
           "serverContentSample": null,
-          "elapsedMs": 151,
+          "elapsedMs": 158,
           "result": "fail",
           "message": "Probe socket closed before model output (code=1000, reason=Session ended)"
         }
